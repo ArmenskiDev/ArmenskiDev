@@ -2,8 +2,13 @@
 
 My name is Martin Armenski and I am a computer science student at York University. I enjoy solving problems and building new projects. Feel free to message me at armenskim7@gmail.com or on [LinkedIn](https://www.linkedin.com/in/martin-armenski-2844b7316).
 
-## I am currently working on:
+##Some of my projects include:
 - [YorkU Course Helper (A small program that helps users search up professors on rate my prof in bulk)](https://github.com/ArmenskiDev/YorkU-Course-Helper)
+- [Network Intrusion Detection System](https://github.com/ArmenskiDev/NetworkIntrusionDetection)
+
+## I am currently working on:
+- [ColdCalling (A platform to help sales with cold calling - Meant to be a web based software as well as an app)](https://github.com/ArmenskiDev/ColdCalling)
+
 <!--
 **ArmenskiDev/ArmenskiDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
