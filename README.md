@@ -2,7 +2,7 @@
 
 My name is Martin Armenski and I am a computer science student at York University. I enjoy solving problems and building new projects. Feel free to message me at armenskim7@gmail.com or on [LinkedIn](https://www.linkedin.com/in/martin-armenski-2844b7316).
 
-##Some of my projects include:
+## Some of my projects include:
 - [YorkU Course Helper (A small program that helps users search up professors on rate my prof in bulk)](https://github.com/ArmenskiDev/YorkU-Course-Helper)
 - [Network Intrusion Detection System](https://github.com/ArmenskiDev/NetworkIntrusionDetection)
 
